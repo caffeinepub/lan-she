@@ -1,0 +1,400 @@
+{
+  "kind": "build_request",
+  "title": "Build Èlan She fashion website with product showcase, admin management, filtering, authentication, and wishlist",
+  "projectName": "Èlan She",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a product data model in the backend that stores designer clothing items with fields: id, name, description, category (dresses/tops/pants), sizes (array), colors (array), price, images (array of URLs), dateAdded (timestamp), and reviews (array)",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "showcase my product which I am making that is clothes",
+          "filter products by category (e.g., dresses, tops, pants), size, color, and price range"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Product model includes all specified fields with appropriate types",
+        "Backend can store and retrieve product data",
+        "Products support multiple sizes and colors as arrays"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement admin authentication system that identifies the website owner as admin with permissions to add, edit, and delete products",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "make me admin as well so that i am able to edit and upload the product column whenever required"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Admin principal is configured and stored in backend",
+        "Admin-only functions are protected and only callable by admin principal",
+        "Non-admin users cannot access admin functions"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create admin panel UI where admin can add new products with form fields for name, description, category, sizes, colors, price, and image URLs",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "make me admin as well so that i am able to edit and upload the product column whenever required"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Admin panel is only visible to authenticated admin user",
+        "Form includes all product fields with appropriate input types",
+        "Successfully submits new products to backend"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create admin panel UI where admin can edit existing products by updating any product field (name, description, category, sizes, colors, price, images)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "make me admin as well so that i am able to edit and upload the product column whenever required"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Admin can select a product to edit",
+        "Edit form pre-populates with current product data",
+        "Changes are saved to backend and reflected immediately"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create admin panel UI where admin can delete products from the catalog",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "make me admin as well so that i am able to edit and upload the product column"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Admin can delete products with confirmation dialog",
+        "Deleted products are removed from backend",
+        "Product list updates after deletion"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create product showcase page displaying all designer clothing items in a grid layout with product images, names, prices, and category tags",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "showcase my product which I am making that is clothes",
+          "fashion website where I will showcase my designer clothes"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Products display in responsive grid layout",
+        "Each product card shows image, name, price, and category",
+        "Clicking a product navigates to detailed product view"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Implement product filtering UI with options to filter by category (dresses, tops, pants), size, color, and price range with interactive filter controls",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "filter products by category (e.g., dresses, tops, pants), size, color, and price range"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Filter sidebar or panel displays all filter options",
+        "Multiple filters can be applied simultaneously",
+        "Product list updates dynamically when filters change",
+        "Active filters are visually indicated"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Implement product sorting UI with options to sort by price (low to high, high to low) and by newest arrivals with a dropdown or button group selector",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "sort products by price (low to high, high to low) and by newest arrivals"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Sort dropdown displays all sorting options",
+        "Products reorder based on selected sort option",
+        "Sorting works in combination with active filters"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Implement backend filtering and sorting logic that accepts filter criteria (category, sizes, colors, price range) and sort options, returning filtered and sorted product lists",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "filter products by category (e.g., dresses, tops, pants), size, color, and price range",
+          "sort products by price (low to high, high to low) and by newest arrivals"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend query function accepts filter and sort parameters",
+        "Returns products matching all active filters",
+        "Products are sorted according to specified sort option"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Integrate Internet Identity authentication for user registration and login throughout the website",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Users should be able to register, log in, and manage their profiles"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can authenticate using Internet Identity",
+        "Authenticated state persists across page refreshes",
+        "Login/logout buttons are visible in navigation"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Create user profile data model in backend that stores user information including principal, profile details, and associated wishlist items",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "manage their profiles",
+          "implement a wishlist feature where logged-in users can add and remove products"
+        ]
+      },
+      "acceptanceCriteria": [
+        "User profile model includes principal and profile fields",
+        "Users can update their profile information",
+        "Each user has associated wishlist data"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Create user profile management page where authenticated users can view and edit their profile information",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "manage their profiles"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Profile page displays current user information",
+        "Users can edit and save profile changes",
+        "Page is only accessible to authenticated users"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Implement wishlist backend functionality that allows authenticated users to add products to their wishlist, remove products from wishlist, and retrieve their complete wishlist",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "implement a wishlist feature where logged-in users can add and remove products they are interested in"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend stores wishlist items per user principal",
+        "Add wishlist function prevents duplicate entries",
+        "Remove wishlist function correctly deletes items",
+        "Get wishlist function returns user's saved products"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Create wishlist UI with add/remove buttons on product cards and product detail pages, visible only to authenticated users",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "logged-in users can add and remove products they are interested in"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Heart or wishlist icon appears on product cards for authenticated users",
+        "Clicking icon toggles product in/out of wishlist",
+        "Icon state reflects whether product is in wishlist",
+        "Non-authenticated users see login prompt when clicking wishlist"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Create dedicated wishlist page where authenticated users can view all saved products with options to remove items or navigate to product details",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "logged-in users can add and remove products they are interested in"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Wishlist page displays all user's saved products",
+        "Users can remove items from wishlist page",
+        "Empty state shown when wishlist has no items",
+        "Page is only accessible to authenticated users"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "Implement product review backend functionality that stores reviews with user principal, rating (1-5 stars), review text, and timestamp for each product",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "add feedback review section in each product column"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Reviews are associated with specific products",
+        "Review model includes user, rating, text, and date fields",
+        "Backend can retrieve all reviews for a product"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Create product review UI on product detail pages where authenticated users can submit reviews with star rating and text feedback",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "add feedback review section in each product column"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Review form appears on product detail pages for authenticated users",
+        "Form includes star rating selector (1-5) and text input",
+        "Submitted reviews appear in product review list",
+        "Non-authenticated users see login prompt for review submission"
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Display all product reviews on product detail pages showing reviewer information, rating, review text, and date in a list format",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "add feedback review section in each product column"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Reviews display below product information on detail page",
+        "Each review shows rating, text, and date",
+        "Reviews are sorted by date (newest first)",
+        "Empty state shown when product has no reviews"
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "text": "Create an About page that describes the Èlan She brand, designer story, and fashion philosophy",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "create one about page as well"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About page is accessible from main navigation",
+        "Page includes sections for brand story and philosophy",
+        "Content is editable by admin for future updates"
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Apply a sophisticated, high-fashion visual design theme to the entire website with elegant typography, refined color palette (avoiding blue and purple unless specified), luxurious spacing, and cohesive styling that reflects designer fashion aesthetics across all pages and components",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Consistent elegant design system applied across all pages",
+        "Typography choices reflect high-fashion aesthetic",
+        "Color palette is sophisticated and fashion-forward",
+        "Layout and spacing create luxurious user experience"
+      ]
+    }
+  ],
+  "constraints": [
+    "User authentication must use Internet Identity, no other authentication methods",
+    "All admin functions must be restricted to the admin principal only",
+    "Product images are stored as URLs, not uploaded files",
+    "Reviews cannot be edited after submission, only added"
+  ],
+  "nonGoals": [
+    "Shopping cart or checkout functionality",
+    "Payment processing",
+    "Order management or fulfillment",
+    "Inventory tracking",
+    "Size or color availability indicators",
+    "Product recommendations or related products",
+    "Email notifications",
+    "Social media sharing features"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Elegant fashion brand logo for Èlan She with sophisticated typography and minimal design elements (elan-she-logo.dim_400x120.png)",
+      "Hero banner image featuring high-fashion aesthetic with elegant draping fabric or designer clothing texture for homepage (hero-banner.dim_1920x600.png)",
+      "Placeholder product image with elegant frame and neutral background for products without images (product-placeholder.dim_800x1000.png)"
+    ],
+    "edits": []
+  }
+}

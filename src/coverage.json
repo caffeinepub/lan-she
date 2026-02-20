@@ -1,0 +1,398 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-20T20:27:11.683Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 20,
+    "implemented": 14,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Create a product data model in the backend that stores designer clothing items with fields: id, name, description, category (dresses/tops/pants), sizes (array), colors (array), price, images (array of URLs), dateAdded (timestamp), and reviews (array)",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-10",
+        "summary": "Integrate Internet Identity authentication for user registration and login throughout the website",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/auth/LoginButton.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/auth/LoginButton.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Create user profile data model in backend that stores user information including principal, profile details, and associated wishlist items",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Create user profile management page where authenticated users can view and edit their profile information",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Profile.tsx",
+          "frontend/src/components/profile/ProfileSetupModal.tsx",
+          "frontend/src/hooks/useGetCallerUserProfile.ts",
+          "frontend/src/App.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Profile.tsx",
+          "frontend/src/components/profile/ProfileSetupModal.tsx",
+          "frontend/src/hooks/useGetCallerUserProfile.ts",
+          "frontend/src/App.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ]
+      },
+      {
+        "id": "REQ-13",
+        "summary": "Implement wishlist backend functionality that allows authenticated users to add products to their wishlist, remove products from wishlist, and retrieve their complete wishlist",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-14",
+        "summary": "Create wishlist UI with add/remove buttons on product cards and product detail pages, visible only to authenticated users",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/wishlist/WishlistButton.tsx",
+          "frontend/src/components/products/ProductCard.tsx",
+          "frontend/src/hooks/useWishlist.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/wishlist/WishlistButton.tsx",
+          "frontend/src/components/products/ProductCard.tsx",
+          "frontend/src/hooks/useWishlist.ts"
+        ]
+      },
+      {
+        "id": "REQ-15",
+        "summary": "Create dedicated wishlist page where authenticated users can view all saved products with options to remove items or navigate to product details",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Wishlist.tsx",
+          "frontend/src/App.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Wishlist.tsx",
+          "frontend/src/App.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ]
+      },
+      {
+        "id": "REQ-16",
+        "summary": "Implement product review backend functionality that stores reviews with user principal, rating (1-5 stars), review text, and timestamp for each product",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-17",
+        "summary": "Create product review UI on product detail pages where authenticated users can submit reviews with star rating and text feedback",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/reviews/ReviewForm.tsx",
+          "frontend/src/pages/ProductDetail.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/reviews/ReviewForm.tsx",
+          "frontend/src/pages/ProductDetail.tsx"
+        ]
+      },
+      {
+        "id": "REQ-18",
+        "summary": "Display all product reviews on product detail pages showing reviewer information, rating, review text, and date in a list format",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/reviews/ReviewList.tsx",
+          "frontend/src/pages/ProductDetail.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/reviews/ReviewList.tsx",
+          "frontend/src/pages/ProductDetail.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-19",
+        "summary": "Create an About page that describes the Èlan She brand, designer story, and fashion philosophy",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/About.tsx",
+          "frontend/src/App.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/About.tsx",
+          "frontend/src/App.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "summary": "Implement admin authentication system that identifies the website owner as admin with permissions to add, edit, and delete products",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-20",
+        "summary": "Apply a sophisticated, high-fashion visual design theme to the entire website with elegant typography, refined color palette (avoiding blue and purple unless specified), luxurious spacing, and cohesive styling that reflects designer fashion aesthetics across all pages and components",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/components/Layout.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/components/Layout.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "summary": "Create admin panel UI where admin can add new products with form fields for name, description, category, sizes, colors, price, and image URLs",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/AdminPanel.tsx",
+          "frontend/src/components/admin/AddProductForm.tsx",
+          "frontend/src/App.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/AdminPanel.tsx",
+          "frontend/src/components/admin/AddProductForm.tsx",
+          "frontend/src/App.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ]
+      },
+      {
+        "id": "REQ-4",
+        "summary": "Create admin panel UI where admin can edit existing products by updating any product field (name, description, category, sizes, colors, price, images)",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/admin/EditProductForm.tsx",
+          "frontend/src/pages/AdminPanel.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/admin/EditProductForm.tsx",
+          "frontend/src/pages/AdminPanel.tsx"
+        ]
+      },
+      {
+        "id": "REQ-5",
+        "summary": "Create admin panel UI where admin can delete products from the catalog",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/admin/DeleteProductList.tsx",
+          "frontend/src/pages/AdminPanel.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/admin/DeleteProductList.tsx",
+          "frontend/src/pages/AdminPanel.tsx"
+        ]
+      },
+      {
+        "id": "REQ-6",
+        "summary": "Create product showcase page displaying all designer clothing items in a grid layout with product images, names, prices, and category tags",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Products.tsx",
+          "frontend/src/components/products/ProductCard.tsx",
+          "frontend/src/App.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Products.tsx",
+          "frontend/src/components/products/ProductCard.tsx",
+          "frontend/src/App.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Implement product filtering UI with options to filter by category (dresses, tops, pants), size, color, and price range with interactive filter controls",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/products/ProductFilters.tsx",
+          "frontend/src/pages/Products.tsx",
+          "frontend/src/hooks/useProductFilters.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/products/ProductFilters.tsx",
+          "frontend/src/pages/Products.tsx",
+          "frontend/src/hooks/useProductFilters.ts"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Implement product sorting UI with options to sort by price (low to high, high to low) and by newest arrivals with a dropdown or button group selector",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/products/ProductSort.tsx",
+          "frontend/src/pages/Products.tsx",
+          "frontend/src/hooks/useProductFilters.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/products/ProductSort.tsx",
+          "frontend/src/pages/Products.tsx",
+          "frontend/src/hooks/useProductFilters.ts"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Implement backend filtering and sorting logic that accepts filter criteria (category, sizes, colors, price range) and sort options, returning filtered and sorted product lists",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/authorization/MixinAuthorization.mo",
+    "backend/authorization/access-control.mo",
+    "backend/main.mo",
+    "build-request.json",
+    "build-template/Dockerfile",
+    "build-template/LICENSE",
+    "build-template/README.md",
+    "build-template/deploy.sh",
+    "build-template/icp.yaml",
+    "build-template/package.json",
+    "build-template/pnpm-lock.yaml",
+    "build-template/pnpm-workspace.yaml",
+    "build-template/scripts/prune-unused-images.js",
+    "build-template/scripts/resize-images.js",
+    "build-template/src/backend/canister.yaml",
+    "build-template/src/backend/system-idl/aaaaa-aa.did",
+    "build-template/src/frontend/canister.yaml",
+    "build-template/src/frontend/components.json",
+    "build-template/src/frontend/env.json",
+    "build-template/src/frontend/eslint-rules/no-bigint-in-query-keys.js",
+    "build-template/src/frontend/eslint-rules/require-internet-identity-provider.js",
+    "build-template/src/frontend/eslint.config.js",
+    "build-template/src/frontend/package.json",
+    "build-template/src/frontend/postcss.config.js",
+    "build-template/src/frontend/src/components/ui/accordion.tsx",
+    "build-template/src/frontend/src/components/ui/alert-dialog.tsx",
+    "build-template/src/frontend/src/components/ui/alert.tsx",
+    "build-template/src/frontend/src/components/ui/aspect-ratio.tsx",
+    "build-template/src/frontend/src/components/ui/avatar.tsx",
+    "build-template/src/frontend/src/components/ui/badge.tsx",
+    "build-template/src/frontend/src/components/ui/breadcrumb.tsx",
+    "build-template/src/frontend/src/components/ui/button.tsx",
+    "build-template/src/frontend/src/components/ui/calendar.tsx",
+    "build-template/src/frontend/src/components/ui/card.tsx",
+    "build-template/src/frontend/src/components/ui/carousel.tsx",
+    "build-template/src/frontend/src/components/ui/chart.tsx",
+    "build-template/src/frontend/src/components/ui/checkbox.tsx",
+    "build-template/src/frontend/src/components/ui/collapsible.tsx",
+    "build-template/src/frontend/src/components/ui/command.tsx",
+    "build-template/src/frontend/src/components/ui/context-menu.tsx",
+    "build-template/src/frontend/src/components/ui/dialog.tsx",
+    "build-template/src/frontend/src/components/ui/drawer.tsx",
+    "build-template/src/frontend/src/components/ui/dropdown-menu.tsx",
+    "build-template/src/frontend/src/components/ui/form.tsx",
+    "build-template/src/frontend/src/components/ui/hover-card.tsx",
+    "build-template/src/frontend/src/components/ui/input-otp.tsx",
+    "build-template/src/frontend/src/components/ui/input.tsx",
+    "build-template/src/frontend/src/components/ui/label.tsx",
+    "build-template/src/frontend/src/components/ui/menubar.tsx",
+    "build-template/src/frontend/src/components/ui/navigation-menu.tsx",
+    "build-template/src/frontend/src/components/ui/pagination.tsx",
+    "build-template/src/frontend/src/components/ui/popover.tsx",
+    "build-template/src/frontend/src/components/ui/progress.tsx",
+    "build-template/src/frontend/src/components/ui/radio-group.tsx",
+    "build-template/src/frontend/src/components/ui/resizable.tsx",
+    "build-template/src/frontend/src/components/ui/scroll-area.tsx",
+    "build-template/src/frontend/src/components/ui/select.tsx",
+    "build-template/src/frontend/src/components/ui/separator.tsx",
+    "build-template/src/frontend/src/components/ui/sheet.tsx",
+    "build-template/src/frontend/src/components/ui/sidebar.tsx",
+    "build-template/src/frontend/src/components/ui/skeleton.tsx",
+    "build-template/src/frontend/src/components/ui/slider.tsx",
+    "build-template/src/frontend/src/components/ui/sonner.tsx",
+    "build-template/src/frontend/src/components/ui/switch.tsx",
+    "build-template/src/frontend/src/components/ui/table.tsx",
+    "build-template/src/frontend/src/components/ui/tabs.tsx",
+    "build-template/src/frontend/src/components/ui/textarea.tsx",
+    "build-template/src/frontend/src/components/ui/toggle-group.tsx",
+    "build-template/src/frontend/src/components/ui/toggle.tsx",
+    "build-template/src/frontend/src/components/ui/tooltip.tsx",
+    "build-template/src/frontend/src/hooks/use-mobile.tsx",
+    "build-template/src/frontend/src/lib/utils.ts",
+    "build-template/src/frontend/tsconfig.json",
+    "build-template/src/frontend/vite.config.js",
+    "build-template/tsconfig.json",
+    "caffeine.lock.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/public/assets/generated/elan-she-logo.dim_400x120.png",
+    "frontend/public/assets/generated/hero-banner.dim_1920x600.png",
+    "frontend/public/assets/generated/product-placeholder.dim_800x1000.png",
+    "frontend/src/App.tsx",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/Layout.tsx",
+    "frontend/src/components/Navigation.tsx",
+    "frontend/src/components/admin/AddProductForm.tsx",
+    "frontend/src/components/admin/DeleteProductList.tsx",
+    "frontend/src/components/admin/EditProductForm.tsx",
+    "frontend/src/components/auth/LoginButton.tsx",
+    "frontend/src/components/products/ProductCard.tsx",
+    "frontend/src/components/products/ProductFilters.tsx",
+    "frontend/src/components/products/ProductSort.tsx",
+    "frontend/src/components/profile/ProfileSetupModal.tsx",
+    "frontend/src/components/reviews/ReviewForm.tsx",
+    "frontend/src/components/reviews/ReviewList.tsx",
+    "frontend/src/components/wishlist/WishlistButton.tsx",
+    "frontend/src/config.ts",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useGetCallerUserProfile.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useProductFilters.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/hooks/useWishlist.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/About.tsx",
+    "frontend/src/pages/AdminPanel.tsx",
+    "frontend/src/pages/Home.tsx",
+    "frontend/src/pages/ProductDetail.tsx",
+    "frontend/src/pages/Products.tsx",
+    "frontend/src/pages/Profile.tsx",
+    "frontend/src/pages/Wishlist.tsx",
+    "frontend/src/ui-summary.json",
+    "frontend/src/utils/StorageClient.ts",
+    "frontend/src/utils/urlParams.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}
