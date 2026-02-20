@@ -9,9 +9,11 @@ import Runtime "mo:core/Runtime";
 import Iter "mo:core/Iter";
 import Array "mo:core/Array";
 import Order "mo:core/Order";
+import Migration "migration";
 import MixinAuthorization "authorization/MixinAuthorization";
 import AccessControl "authorization/access-control";
 
+(with migration = Migration.run)
 actor {
   let accessControlState = AccessControl.initState();
   include MixinAuthorization(accessControlState);
@@ -22,7 +24,7 @@ actor {
     id : ProductId;
     name : Text;
     description : Text;
-    category : Text; // e.g., "dresses" | "tops" | "pants"
+    category : Text;
     sizes : [Text];
     colors : [Text];
     price : Float;
@@ -40,7 +42,7 @@ actor {
 
   public type Review = {
     principal : Principal;
-    rating : Nat8; // 1-5
+    rating : Nat8;
     reviewText : Text;
     timestamp : Int;
   };
@@ -90,7 +92,6 @@ actor {
     };
   };
 
-  // User Profile Management Functions
   public query ({ caller }) func getCallerUserProfile() : async ?UserProfile {
     if (not (AccessControl.hasPermission(accessControlState, caller, #user))) {
       Runtime.trap("Unauthorized: Only users can access profiles");
@@ -112,7 +113,6 @@ actor {
     userProfiles.add(caller, profile);
   };
 
-  // Product Management Functions (Admin Only)
   public shared ({ caller }) func addProduct(product : Product) : async ProductId {
     if (not (AccessControl.hasPermission(accessControlState, caller, #admin))) {
       Runtime.trap("Unauthorized: Only admins can perform this action");
@@ -153,7 +153,6 @@ actor {
     products.remove(productId);
   };
 
-  // Public Product Query Functions (Accessible to all including guests)
   public query func getFilteredProducts(filter : ProductFilter) : async [Product] {
     let filtered = products.values().toArray().filter(
       func(p) {
@@ -243,7 +242,6 @@ actor {
     };
   };
 
-  // Wishlist Functions (User Only)
   public shared ({ caller }) func toggleWishlist(productId : ProductId) : async () {
     if (not (AccessControl.hasPermission(accessControlState, caller, #user))) {
       Runtime.trap("Unauthorized: Only users can manage wishlist");
@@ -292,7 +290,6 @@ actor {
     };
   };
 
-  // Review Functions
   public shared ({ caller }) func addReview(productId : ProductId, review : Review) : async () {
     if (not (AccessControl.hasPermission(accessControlState, caller, #user))) {
       Runtime.trap("Unauthorized: Only users can add reviews");

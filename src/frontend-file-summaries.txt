@@ -12,7 +12,7 @@
   "frontend/src/pages/Home.tsx": "Homepage with hero banner, brand messaging sections, and call-to-action to explore the collection.",
   "frontend/src/pages/Products.tsx": "Products listing page with filtering sidebar, sorting dropdown, responsive grid layout, and mobile filter sheet.",
   "frontend/src/pages/ProductDetail.tsx": "Product detail page with image carousel, product information, wishlist button, and reviews section with form and list.",
-  "frontend/src/pages/About.tsx": "About page describing Èlan She brand story, design philosophy, mission, and core values.",
+  "frontend/src/pages/About.tsx": "About page describing Èlan She brand story, CEO Vaishnavi Srivastava's biography with her credentials (Master in History, MBA in Marketing, NET qualified) and journey, design philosophy, mission, and core values with sophisticated styling and gold accents.",
   "frontend/src/pages/Profile.tsx": "User profile page for authenticated users to view and edit their name and see their principal ID.",
   "frontend/src/pages/Wishlist.tsx": "Wishlist page displaying all saved products for authenticated users with empty state message.",
   "frontend/src/pages/AdminPanel.tsx": "Admin panel with tabbed interface for adding, editing, and deleting products, restricted to admin users only.",

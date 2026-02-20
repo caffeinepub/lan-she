@@ -29,6 +29,35 @@ export default function About() {
           </div>
         </section>
 
+        {/* CEO Section */}
+        <section className="space-y-4 rounded-lg border border-primary/20 bg-primary/5 p-8">
+          <h2 className="font-serif text-2xl font-light tracking-wide text-primary">
+            Meet Our Founder
+          </h2>
+          <div className="space-y-4 leading-relaxed text-muted-foreground">
+            <p>
+              <span className="font-serif text-lg font-medium text-foreground">
+                Vaishnavi Srivastava
+              </span>
+              , the visionary CEO and founder of Èlan She, brings a unique blend of academic excellence
+              and artistic passion to the fashion industry. With a Master's degree in History, MBA in Marketing, and NET
+              qualification, she combines scholarly depth with business acumen and creative innovation.
+            </p>
+            <p>
+              An accomplished artist and designer, Vaishnavi has crafted distinctive designer logos
+              for various firms, establishing herself as a creative force in the branding world. Her
+              enthusiasm for the fashion industry is matched only by her dedication to creating
+              meaningful, elegant designs that tell a story.
+            </p>
+            <p>
+              Èlan She represents Vaishnavi's new journey—a culmination of her artistic vision,
+              historical appreciation for timeless aesthetics, and passion for empowering individuals
+              through fashion. Her unique perspective shapes every aspect of the brand, from design
+              philosophy to the carefully curated collections that define Èlan She.
+            </p>
+          </div>
+        </section>
+
         {/* Philosophy */}
         <section className="space-y-4">
           <h2 className="font-serif text-2xl font-light tracking-wide">Design Philosophy</h2>
